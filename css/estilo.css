@@ -1,0 +1,39 @@
+ *{
+           margin: 0;
+           border: 0;
+           padding: 0;
+       }
+       #imagem-topo{
+           background-color: rgba(220,220,220);
+           text-align: center;
+       }
+       p{
+           padding: 25px;
+           text-align: justify;
+           font-family: arial;
+           font-size: 18px;
+       }
+       h1,h2{
+           font-family: arial;
+           text-align: center;
+           color: rgba(72,61,139);
+       }
+       h3{
+        font-family: arial;
+       }
+       footer{
+         background-color: rgba(220,220,220);
+           text-align: center;
+       }
+       img{
+           width: 50%;
+           height: 50%;
+       }
+       .contato{
+           font-size: 1em;
+       }
+       .cliente{
+           text-align: center;
+           color: rgba(72,61,139);
+           font-family: arial;
+       }
